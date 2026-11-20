@@ -106,9 +106,9 @@ The VPS also runs other services, so a 3B model (~2-3 GB RAM at inference) was c
 
 | Rank | Dense retrieval only | Dense retrieval + reranker |
 |---|---|---|
-| 1 | Stardrift 76% | Stardrift 98% |
-| 2 | Waypoint Transit 71% (urban planning, irrelevant) | SkyLink 22% |
-| 3 | Wanderlog 70% | Wanderlog 18% |
+| 1 | Stardrift 76% | Stardrift 96% |
+| 2 | Waypoint Transit 71% (urban planning, irrelevant) | Wanderlog 19% |
+| 3 | Wanderlog 70% | SkyLink 16% |
 | 4 | Veeza AI 70% (visas, irrelevant) | filtered out (<10%) |
 | 5 | PLANO AI 70% (construction, irrelevant) | filtered out (<10%) |
 
