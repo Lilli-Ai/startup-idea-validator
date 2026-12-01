@@ -8,7 +8,7 @@ Describe an idea in one or two sentences. A LangGraph agent decides which tools 
 
 ## What it does
 
-- **Semantic search over Y Combinator:** dense retrieval over the public yc-oss dataset (6,286 companies), followed by cross-encoder reranking and a relevance threshold.
+- **Semantic search over Y Combinator:** dense retrieval over the public yc-oss dataset (6,286 companies; 54 without a description are skipped, 6,232 are searched), followed by cross-encoder reranking and a relevance threshold.
 - **Live web search:** current competitors, reviews and product pages via Tavily, with automatic DuckDuckGo fallback.
 - **Agentic tool use:** a local LLM decides which tools to call and how to phrase each query.
 - **Grounded report:** tables, links and competitor lists are built deterministically from tool outputs; every competitor named by the model is verified against retrieved data.
