@@ -1,6 +1,6 @@
 # Startup Idea Validator
 
-**Agentic RAG system that checks a startup idea against 6,000+ Y Combinator companies and the live web, running on a self-hosted local LLM.**
+**Agentic RAG system that checks a startup idea against 6,232 Y Combinator companies and the live web, running on a self-hosted local LLM.**
 
 Describe an idea in one or two sentences. A LangGraph agent decides which tools to call, retrieves semantically similar YC startups from a vector database, searches the web for current competitors, and returns a structured, source-linked competitor report.
 
